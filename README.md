@@ -12,7 +12,7 @@ Meu nome é Amon Bini
 
   ![](https://media1.tenor.com/m/31044VVA7iMAAAAC/mewing-cat.gif)
 
-  - Estou no 9° ano do colégio
+  - Estou no 1° ano do colégio
  
     ![](https://media1.tenor.com/m/cDl7v8avyC0AAAAd/breaking-bad-walter-white.gif)
 
